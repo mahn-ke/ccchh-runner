@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   forgejo-runner:
-    image: code.forgejo.org/forgejo/runner:13.3.0
+    image: code.forgejo.org/forgejo/runner:13.3.0@sha256:99467ac759767c1e47088d766dc452d70a64cd737b077e9a374cf97927c2f015
     restart: unless-stopped
     privileged: true
     user: "0:0"
